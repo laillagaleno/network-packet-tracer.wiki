@@ -83,3 +83,8 @@ Rede 2:
 Rede 3:
 ![image](https://github.com/laillagaleno/network-packet-tracer/assets/82004991/27417a02-2f4a-4e96-930a-4ded1e1fd0fc)
 
+Por fim, confura o teste de conexão do ping de um pc da rede 1 na rede 2, e virce versa. e um ping da rede 2 na rede 3:
+
+
+https://github.com/laillagaleno/network-packet-tracer/assets/82004991/aa488f3f-90b4-4349-b6d0-63383178aac8
+
