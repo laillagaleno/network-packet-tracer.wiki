@@ -56,6 +56,13 @@ Por ultimo, a nossa Rede 3 está conectado na entrada GigabitEthernet2/0, assim 
 
 ** Agora vamos configurar cada computador de cada rede, com seus respectivos IPS **
 
-![Computador - Rede 1](https://github.com/laillagaleno/network-packet-tracer/assets/82004991/268a6db6-b3ab-4587-a8fc-b0e5e5a6e3ed)
+Voce deverar adicionar o endereço IP de acordo com a porta que voce configurou no roteador para cada rede. Abaixo esta um exemplo da configuração de um computador de cada red:
 
-Você precisa configurar cada computador dessa rede entrando na interface de configuração do IP. Nela você terá que alterar o endereço IP do computador para um IP de classe A válido.
+Rede 1:
+![image](https://github.com/laillagaleno/network-packet-tracer/assets/82004991/18e8a71a-a488-4f46-bcae-b6c5f4e56394)
+
+Rede 2:
+![image](https://github.com/laillagaleno/network-packet-tracer/assets/82004991/f0499572-e5ce-4ee3-8547-d76bd69a04b6)
+
+Rede 3:
+![image](https://github.com/laillagaleno/network-packet-tracer/assets/82004991/5c89bc96-4e1b-4fe1-bf39-0f1787bdaea2)
