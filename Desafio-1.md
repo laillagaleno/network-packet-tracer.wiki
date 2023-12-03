@@ -45,14 +45,18 @@ Nossa rede ficou assim:
 ## Configuração dos endereços IP
 Verifique em quais entradas estão ligadas os Switchs, depois disso abra as configurações do roteador e para a Rede 1, nosso Switch está conectado na entrada GigabitEthernet0/0, assim configuraremos o endereço IP com classe A, conforme a imagem abaixo: 
 
-![ROTEADOR - entrada 0](https://github.com/laillagaleno/network-packet-tracer/assets/82004991/a0438452-71dc-4045-963a-2c21e761846a)
+![image](https://github.com/laillagaleno/network-packet-tracer/assets/82004991/333be726-277f-4ca6-a628-b244599618c8)
 
 A nossa Rede 2 está conectado na entrada GigabitEthernet1/0, assim configuraremos o endereço IP com classe B, conforme a imagem abaixo:
 
-![ROTEADOR - entrada 1](https://github.com/laillagaleno/network-packet-tracer/assets/82004991/355e36a9-264b-4963-9766-87a7d5d00a29)
+![image](https://github.com/laillagaleno/network-packet-tracer/assets/82004991/19846740-9699-42cd-957d-ab131431decc)
 
 Por ultimo, a nossa Rede 3 está conectado na entrada GigabitEthernet2/0, assim configuraremos o endereço IP com classe C, conforme a imagem abaixo:
-![ROTEADOR - entrada 2](https://github.com/laillagaleno/network-packet-tracer/assets/82004991/d3e8f9f4-963e-4b93-8091-9a84223a6fd6)
+
+![image](https://github.com/laillagaleno/network-packet-tracer/assets/82004991/9aeb09c4-edc5-43b5-a18f-151c05e6a589)
+
+Agora precisamos fazer as rotas para cada endereço IP: 
+![image](https://github.com/laillagaleno/network-packet-tracer/assets/82004991/543205f3-95df-4433-9d50-792ec9dce66d)
 
 **Agora vamos configurar cada computador de cada rede, com seus respectivos IP**
 
@@ -70,4 +74,12 @@ Rede 3:
 **Pronto! Agora vamos testar as comunicação entre cada rede**
 
 # Teste da conectividade
+Rede 1: 
+![image](https://github.com/laillagaleno/network-packet-tracer/assets/82004991/e9863fa8-4fe5-4009-bead-f53c6bd22dff)
+
+Rede 2: 
+![image](https://github.com/laillagaleno/network-packet-tracer/assets/82004991/f9899960-cf3b-4920-88b3-533e32cbec3a)
+
+Rede 3:
+![image](https://github.com/laillagaleno/network-packet-tracer/assets/82004991/27417a02-2f4a-4e96-930a-4ded1e1fd0fc)
 
