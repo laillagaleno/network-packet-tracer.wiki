@@ -54,7 +54,7 @@ A nossa Rede 2 está conectado na entrada GigabitEthernet1/0, assim configurarem
 Por ultimo, a nossa Rede 3 está conectado na entrada GigabitEthernet2/0, assim configuraremos o endereço IP com classe C, conforme a imagem abaixo:
 ![ROTEADOR - entrada 2](https://github.com/laillagaleno/network-packet-tracer/assets/82004991/d3e8f9f4-963e-4b93-8091-9a84223a6fd6)
 
-** Agora vamos configurar cada computador de cada rede, com seus respectivos IPS **
+**Agora vamos configurar cada computador de cada rede, com seus respectivos IP**
 
 Voce deverar adicionar o endereço IP de acordo com a porta que voce configurou no roteador para cada rede. Abaixo esta um exemplo da configuração de um computador de cada red:
 
@@ -66,3 +66,8 @@ Rede 2:
 
 Rede 3:
 ![image](https://github.com/laillagaleno/network-packet-tracer/assets/82004991/5c89bc96-4e1b-4fe1-bf39-0f1787bdaea2)
+
+**Pronto! Agora vamos testar as comunicação entre cada rede**
+
+# Teste da conectividade
+
