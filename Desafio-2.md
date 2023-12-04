@@ -25,6 +25,10 @@ Conecte o roteador ao switche e os wireless usando cabos Ethernet. Fique atento 
 
 ![image](https://github.com/laillagaleno/network-packet-tracer/assets/82004991/cf1c50d6-990f-4b5d-bd3b-bcf130b936f1)
 
+Configure a tabela de roteamento:
+![image](https://github.com/laillagaleno/network-packet-tracer/assets/82004991/6da6984e-883f-465d-ae8d-f6c38d0ee695)
+
+
 ## Configurar os dispositivos de rede
 
 Depois de instalar a infraestrutura de rede, é hora de configurar os dispositivos de rede. Isso inclui a configuração dos endereços IP, máscaras de rede e gateways padrão.
