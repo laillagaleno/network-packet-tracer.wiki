@@ -156,6 +156,7 @@ https://github.com/laillagaleno/network-packet-tracer/assets/82004991/b873976e-0
 
 Confira o arquivo completo desse projeto abaixo:
 
+[Arquivo do Projeto 2](https://github.com/laillagaleno/network-packet-tracer/blob/main/P2.pkt)
 
 
 
