@@ -93,7 +93,7 @@ Rede 3: Ping de um computador da rede para os demais
 
 Por fim, confira o teste de ping de um computador da Rede 1 -> Rede 2, e vice-versa. E o teste de pind de um computador da Rede 2 -> Rede 3, conforme o vídeo abaixo:
 
-
+![image](https://github.com/laillagaleno/network-packet-tracer/blob/main/prints/Desafio%201.gif)
 
 **Você chegou ao final desse desafio! Parabéns!**
 
