@@ -130,3 +130,33 @@ Rede 3:
 Acesse as configurações do computador em 'PC Wireless' e selecione "Connect". Procure a rede Wifi que deseja conectar e forneça a senha da rede:
 
 ![image](https://github.com/laillagaleno/network-packet-tracer/assets/82004991/bfd00aa5-921f-4525-9d1a-73fa54cc968f)
+
+# Teste de conectividade
+Rede 1 do prédio 2: Ping de um computador na rede
+
+![image](https://github.com/laillagaleno/network-packet-tracer/assets/82004991/47cba7ee-3ec0-40ac-9f39-fb4e65e1bb9a)
+
+Rede 2 do prédio 2: Ping de um notebook para outro notebook na rede:
+
+![image](https://github.com/laillagaleno/network-packet-tracer/assets/82004991/52390de3-2de7-4991-9429-340f5cbd76d8)
+
+Rede 3 do prédio 2: Ping de um notebook para outro notebook na rede:
+
+![image](https://github.com/laillagaleno/network-packet-tracer/assets/82004991/1e970f03-bf74-40fb-9c8f-a8645417aca7)
+
+
+Acesso à Internet de um dos computadores do Prédio 2:
+![image](https://github.com/laillagaleno/network-packet-tracer/assets/82004991/573b331b-ded5-4865-be36-b59e9cb91933)
+
+Ping de um computador do Prédio 2 no Prédio 1:
+
+https://github.com/laillagaleno/network-packet-tracer/assets/82004991/b873976e-05a6-41d7-b28c-6c059d4e7646
+
+**Você chegou ao final desse desafio! Parabéns!**
+
+Confira o arquivo completo desse projeto abaixo:
+
+
+
+
+
