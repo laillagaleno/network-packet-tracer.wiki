@@ -82,7 +82,7 @@ Rede 3:
 
 Serial:
 
-![image](https://github.com/laillagaleno/network-packet-tracer/assets/82004991/080ea858-5729-432f-aeb0-135ae2b7360c)
+![image](https://github.com/laillagaleno/network-packet-tracer/assets/82004991/3721936d-d3c6-4a2d-9340-d136a39505f4)
 
 Agora precisamos fazer as rotas de endereçamento para cada endereço IP, conforme a imagem abaixo:
 
@@ -94,7 +94,7 @@ Agora precisamos fazer as rotas de endereçamento para cada endereço IP, confor
 
 Após instalar a infraestrutura de rede, é hora de configurar os dispositivos de rede. Isso inclui a configuração dos endereços IP, máscaras de rede e gateways padrão.
 
-Para a rede 1, configure o servidor DHCP para atribuir endereços IP automaticamente aos 14 computadores.
+Para a **Rede 1**, configure o servidor DHCP para atribuir endereços IP automaticamente aos 14 computadores.
 
 #### Configurando o servidor DHCP
 Clique no servidor e, no menu superior, selecione Services. Clique em DHCP e, em seguida, em On. Configure colocando o gateway, o DNS, o endereço IP e a máscara, como na imagem abaixo:
@@ -105,7 +105,7 @@ Além disso, configure o IP desse computador/servidor, como na imagem abaixo:
 
 ![image](https://github.com/laillagaleno/network-packet-tracer/assets/82004991/76e5a135-be0c-498e-8077-78dba81254c5)
 
-Para a rede 2 e 3, configure o ponto de acesso Wi-Fi com uma senha de acesso.
+Para a **Rede 2 e 3**, configure o ponto de acesso Wi-Fi com uma senha de acesso.
 
 #### Configurando o Wifi
 Acesse as configurações de cada roteador Wifi, informe o nome da rede, o método de autenticação e o tipo de criptografia, conforma as imagens abaixo:
@@ -126,10 +126,7 @@ Rede 3:
 
 ![image](https://github.com/laillagaleno/network-packet-tracer/assets/82004991/f2291ca6-90fd-40c6-8953-6af7855789ec)
 
-##### Conectando cada notebook 
+#### Conectando cada notebook 
 Acesse as configurações do computador em 'PC Wireless' e selecione "Connect". Procure a rede Wifi que deseja conectar e forneça a senha da rede:
 
 ![image](https://github.com/laillagaleno/network-packet-tracer/assets/82004991/bfd00aa5-921f-4525-9d1a-73fa54cc968f)
-
-
-
