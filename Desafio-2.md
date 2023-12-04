@@ -1,4 +1,3 @@
-# Desafio 2
 Nesse desafio, você de fazer uma nova rede de computadores para o novo prédio da empresa EHNOS. Esse novo prédio conta com 20 computadores, sendo 1 servidor responsável por distribuir endereçamento automático entre os computadores. Tomo nota: 
 * Use 2 roteadores Wi-Fi
 * Dos 20 computadores, 15 são computadores e 5 são por Wi-Fi (notebooks)
