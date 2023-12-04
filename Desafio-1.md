@@ -1,5 +1,3 @@
-# Desafio 1
-
 Neste desafio, você será responsável por montar uma rede de computadores para a empresa EHNOS. A empresa possui 25 computadores, divididos em três redes:
 
 * Rede 1: 10 computadores com IP de classe A
