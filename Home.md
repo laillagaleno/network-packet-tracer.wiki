@@ -1,6 +1,6 @@
 
 
-| <img src="https://github.com/laillagaleno/network-packet-tracer/assets/82004991/9170e6e7-c31a-4afd-ad74-81c3eec33758" alt="drawing" width="50"/>| Instituto Federal de Educação, Ciência e Tecnologia do Maranhão |
+| <img src="https://github.com/laillagaleno/network-packet-tracer/blob/main/logo.png" alt="drawing" width="50"/>| Instituto Federal de Educação, Ciência e Tecnologia do Maranhão |
 | ---      | ---       |
 | Aluna: | Lailla Galeno da Silva |
 | Disciplina:  |  Redes de Computadores I  |
