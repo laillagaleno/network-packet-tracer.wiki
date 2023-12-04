@@ -32,7 +32,7 @@ A rede deve ser interligada com 2 hubs e 3 switches.
 
 Conecte o roteador aos switches usando cabos Ethernet. Fique atento em identificar em qual porta de conexão eles estão sendo conectados! Nossa rede ficou assim:
 
-![imag](https://github.com/laillagaleno/network-packet-tracer/assets/82004991/faf87ae7-01e5-47b1-957f-5aec64992d65)
+![imag](https://github.com/laillagaleno/network-packet-tracer/blob/main/prints/1.png)
 
 **Agora vamos configurar o roteador e os computadores para encaminhar o tráfego entre as redes.**
 
@@ -48,32 +48,32 @@ Verifique em quais entradas estão ligadas os Switchs, depois disso, abra as con
 
 Rede 1
 
-![image](https://github.com/laillagaleno/network-packet-tracer/assets/82004991/333be726-277f-4ca6-a628-b244599618c8)
+![image](https://github.com/laillagaleno/network-packet-tracer/blob/main/prints/2.png)
 
 Rede 2
 
-![image](https://github.com/laillagaleno/network-packet-tracer/assets/82004991/19846740-9699-42cd-957d-ab131431decc)
+![image](https://github.com/laillagaleno/network-packet-tracer/blob/main/prints/3.png)
 
 Rede 3
 
-![image](https://github.com/laillagaleno/network-packet-tracer/assets/82004991/9aeb09c4-edc5-43b5-a18f-151c05e6a589)
+![image](https://github.com/laillagaleno/network-packet-tracer/blob/main/prints/4.png)
 
 Agora precisamos fazer as rotas de endereçamento para cada endereço IP, conforme a imagem abaixo: 
 
-![image](https://github.com/laillagaleno/network-packet-tracer/assets/82004991/543205f3-95df-4433-9d50-792ec9dce66d)
+![image](https://github.com/laillagaleno/network-packet-tracer/blob/main/prints/5.png)
 
 **Agora configuraremos cada computador de cada rede, com seus respectivos IP**
 
 Voce deverar adicionar o endereço IP de acordo com a porta que voce configurou no roteador para cada rede. Abaixo esta um exemplo da configuração de um computador de cada rede:
 
 Rede 1:
-![image](https://github.com/laillagaleno/network-packet-tracer/assets/82004991/18e8a71a-a488-4f46-bcae-b6c5f4e56394)
+![image](https://github.com/laillagaleno/network-packet-tracer/blob/main/prints/6.png)
 
 Rede 2:
-![image](https://github.com/laillagaleno/network-packet-tracer/assets/82004991/f0499572-e5ce-4ee3-8547-d76bd69a04b6)
+![image](https://github.com/laillagaleno/network-packet-tracer/blob/main/prints/7.png)
 
 Rede 3:
-![image](https://github.com/laillagaleno/network-packet-tracer/assets/82004991/5c89bc96-4e1b-4fe1-bf39-0f1787bdaea2)
+![image](https://github.com/laillagaleno/network-packet-tracer/blob/main/prints/8.png)
 
 **Pronto! Agora vamos testar a comunicação entre cada rede**
 
@@ -81,19 +81,19 @@ Rede 3:
 
 Rede 1: Ping de um computador da rede para os demais 
 
-![image](https://github.com/laillagaleno/network-packet-tracer/assets/82004991/e9863fa8-4fe5-4009-bead-f53c6bd22dff)
+![image](https://github.com/laillagaleno/network-packet-tracer/blob/main/prints/9.png)
 
 Rede 2: Ping de um computador da rede para os demais 
 
-![image](https://github.com/laillagaleno/network-packet-tracer/assets/82004991/f9899960-cf3b-4920-88b3-533e32cbec3a)
+![image](https://github.com/laillagaleno/network-packet-tracer/blob/main/prints/10.png)
 
 Rede 3: Ping de um computador da rede para os demais
  
-![image](https://github.com/laillagaleno/network-packet-tracer/assets/82004991/27417a02-2f4a-4e96-930a-4ded1e1fd0fc)
+![image](https://github.com/laillagaleno/network-packet-tracer/blob/main/prints/11.png)
 
 Por fim, confira o teste de ping de um computador da Rede 1 -> Rede 2, e vice-versa. E o teste de pind de um computador da Rede 2 -> Rede 3, conforme o vídeo abaixo:
 
-https://github.com/laillagaleno/network-packet-tracer/assets/82004991/aa488f3f-90b4-4349-b6d0-63383178aac8
+
 
 **Você chegou ao final desse desafio! Parabéns!**
 
