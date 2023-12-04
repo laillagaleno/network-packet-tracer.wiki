@@ -31,18 +31,18 @@ Adicione um servidor e o conecte a porta Gigabit do roteador central.
 
 Nossa rede ficou assim:
 
-![image](https://github.com/laillagaleno/network-packet-tracer/assets/82004991/fd009fef-94a3-488b-b6fd-792ba6512e2b)
+![image](https://github.com/laillagaleno/network-packet-tracer/blob/main/prints/12.png)
 
 **Agora configuraremos cada roteador e computador.**
 
 ## Configurando o servidor DNS
 1. Clique no servidor e, no menu superior, selecione Services. Clique em DNS e, em seguida, em On. 
 2. Para adicionar registros DNS, clique em Records. Em seguida, selecione o tipo de registro que deseja adicionar e insira os valores necessários. No nosso exemplo colocamos o nome de domínio como "ehnos.com" e o endereço IP "210.100.10.2":
-![image](https://github.com/laillagaleno/network-packet-tracer/assets/82004991/39115f6d-b2b1-4fca-8a23-5e7cd8a5dea6)
+![image](https://github.com/laillagaleno/network-packet-tracer/blob/main/prints/13.png)
 
 Configuração da rede: 
 
-![image](https://github.com/laillagaleno/network-packet-tracer/assets/82004991/3a56e3af-7156-49d1-bd04-72bdeebbd7c4)
+![image](https://github.com/laillagaleno/network-packet-tracer/blob/main/prints/14.png)
 
 ## Configurando o Roteador que interliga os dois prédios
 Verifique em quais redes estão ligadas em cada entrada do roteador, depois disso, abra as configurações de endereçamento do roteador. Cada entrada de rede será configurado conforme a classe, endereçamento e mascara da tabela abaixo:
@@ -54,7 +54,7 @@ Verifique em quais redes estão ligadas em cada entrada do roteador, depois diss
 
 Configure a tabela de roteamento com esses endereços IP:
 
-![image](https://github.com/laillagaleno/network-packet-tracer/assets/82004991/79b935f1-dcdc-4cda-9f0a-63cd9cbf3f21)
+![image](https://github.com/laillagaleno/network-packet-tracer/blob/main/prints/15.png)
 
 **Acrescente também o endereço 208.100.10.1/24 na tabela de roteamento do roteador do Prédio 1**
 
@@ -69,23 +69,23 @@ Verifique em quais redes estão ligadas em cada entrada do roteador central do p
 
 Rede 1:
 
-![image](https://github.com/laillagaleno/network-packet-tracer/assets/82004991/34d0546a-33a1-4b4e-9283-e483fb6ec91e)
+![image](https://github.com/laillagaleno/network-packet-tracer/blob/main/prints/16.png)
 
 Rede 2:
 
-![image](https://github.com/laillagaleno/network-packet-tracer/assets/82004991/6f89cd13-f683-4b3a-8992-83c0ba847dcf)
+![image](https://github.com/laillagaleno/network-packet-tracer/blob/main/prints/17.png)
 
 Rede 3:
 
-![image](https://github.com/laillagaleno/network-packet-tracer/assets/82004991/298e6717-be5d-4005-a52e-612df445c565)
+![image](https://github.com/laillagaleno/network-packet-tracer/blob/main/prints/18.png)
 
 Serial:
 
-![image](https://github.com/laillagaleno/network-packet-tracer/assets/82004991/3721936d-d3c6-4a2d-9340-d136a39505f4)
+![image](https://github.com/laillagaleno/network-packet-tracer/blob/main/prints/19.png)
 
 Agora precisamos fazer as rotas de endereçamento para cada endereço IP, conforme a imagem abaixo:
 
-![image](https://github.com/laillagaleno/network-packet-tracer/assets/82004991/6da6984e-883f-465d-ae8d-f6c38d0ee695)
+![image](https://github.com/laillagaleno/network-packet-tracer/blob/main/prints/20.png)
 
 **Agora configuraremos cada computador de cada rede, com seus respectivos IP**
 
@@ -98,11 +98,11 @@ Para a **Rede 1**, configure o servidor DHCP para atribuir endereços IP automat
 #### Configurando o servidor DHCP
 Clique no servidor e, no menu superior, selecione Services. Clique em DHCP e, em seguida, em On. Configure colocando o gateway, o DNS, o endereço IP e a máscara, como na imagem abaixo:
 
-![image](https://github.com/laillagaleno/network-packet-tracer/assets/82004991/bd4af662-4d78-4458-a481-50803b3c8d69)
+![image](https://github.com/laillagaleno/network-packet-tracer/blob/main/prints/21.png)
 
 Além disso, configure o IP desse computador/servidor, como na imagem abaixo:
 
-![image](https://github.com/laillagaleno/network-packet-tracer/assets/82004991/76e5a135-be0c-498e-8077-78dba81254c5)
+![image](https://github.com/laillagaleno/network-packet-tracer/blob/main/prints/22.png)
 
 Para a **Rede 2 e 3**, configure o ponto de acesso Wi-Fi com uma senha de acesso.
 
@@ -111,45 +111,47 @@ Acesse as configurações de cada roteador Wifi, informe o nome da rede, o méto
 
 Rede 2: 
 
-![image](https://github.com/laillagaleno/network-packet-tracer/assets/82004991/c0da0d72-0573-405e-9577-a4ecbe4acd0a)
+![image](https://github.com/laillagaleno/network-packet-tracer/blob/main/prints/23.png)
 
 Rede 3: 
 
-![image](https://github.com/laillagaleno/network-packet-tracer/assets/82004991/16b1517d-fecd-4c50-a41b-632e51c49f84)
+![image](https://github.com/laillagaleno/network-packet-tracer/blob/main/prints/24.png)
 
 **Agora configure o endereçamento desse roteador conforme a imagem abaixo:**
 
-![image](https://github.com/laillagaleno/network-packet-tracer/assets/82004991/6c6ed461-9292-4336-ab7c-74e018f3bbfc)
+![image](https://github.com/laillagaleno/network-packet-tracer/blob/main/prints/25.png)
 
 **Agora configure a rede LAN, conforme a imagem abaixo:**
 
-![image](https://github.com/laillagaleno/network-packet-tracer/assets/82004991/f2291ca6-90fd-40c6-8953-6af7855789ec)
+![image](https://github.com/laillagaleno/network-packet-tracer/blob/main/prints/26.png)
 
 #### Conectando cada notebook 
 Acesse as configurações do computador em 'PC Wireless' e selecione "Connect". Procure a rede Wifi que deseja conectar e forneça a senha da rede:
 
-![image](https://github.com/laillagaleno/network-packet-tracer/assets/82004991/bfd00aa5-921f-4525-9d1a-73fa54cc968f)
+![image](https://github.com/laillagaleno/network-packet-tracer/blob/main/prints/27.png)
 
 # Teste de conectividade
 Rede 1 do prédio 2: Ping de um computador na rede
 
-![image](https://github.com/laillagaleno/network-packet-tracer/assets/82004991/47cba7ee-3ec0-40ac-9f39-fb4e65e1bb9a)
+![image](https://github.com/laillagaleno/network-packet-tracer/blob/main/prints/28.png)
 
 Rede 2 do prédio 2: Ping de um notebook para outro notebook na rede:
 
-![image](https://github.com/laillagaleno/network-packet-tracer/assets/82004991/52390de3-2de7-4991-9429-340f5cbd76d8)
+![image](https://github.com/laillagaleno/network-packet-tracer/blob/main/prints/29.png)
 
 Rede 3 do prédio 2: Ping de um notebook para outro notebook na rede:
 
-![image](https://github.com/laillagaleno/network-packet-tracer/assets/82004991/1e970f03-bf74-40fb-9c8f-a8645417aca7)
+![image](https://github.com/laillagaleno/network-packet-tracer/blob/main/prints/30.png)
 
 
 Acesso à Internet de um dos computadores do Prédio 2:
-![image](https://github.com/laillagaleno/network-packet-tracer/assets/82004991/573b331b-ded5-4865-be36-b59e9cb91933)
+![image](https://github.com/laillagaleno/network-packet-tracer/blob/main/prints/31.png)
 
 Ping de um computador do Prédio 2 no Prédio 1:
 
-https://github.com/laillagaleno/network-packet-tracer/assets/82004991/b873976e-05a6-41d7-b28c-6c059d4e7646
+
+![imagem](https://github.com/laillagaleno/network-packet-tracer/blob/main/prints/Desafio2.gif)
+
 
 **Você chegou ao final desse desafio! Parabéns!**
 
